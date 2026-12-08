@@ -1,0 +1,5 @@
+tools/
+*.zip
+*.log
+node_modules/
+.claude/decision.log
